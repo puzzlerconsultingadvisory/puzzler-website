@@ -10,8 +10,8 @@ const ORIGIN = 'https://puzzlerconsultingadvisory.com';
 // [public URL path, source file, changefreq, priority]
 const PAGES = [
   ['/', 'index.html', 'monthly', '1.0'],
+  ['/contact', 'contact.html', 'monthly', '0.7'],
   ['/capability-brief', 'capability-brief.html', 'yearly', '0.6'],
-  ['/making-the-pieces-fit', 'making-the-pieces-fit.html', 'yearly', '0.6'],
   ['/5-things-to-know-about-a-fit-call', '5-things-to-know-about-a-fit-call.html', 'yearly', '0.6'],
   ['/privacy.html', 'privacy.html', 'yearly', '0.3'],
   ['/terms.html', 'terms.html', 'yearly', '0.3'],

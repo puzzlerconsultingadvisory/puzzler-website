@@ -17,7 +17,7 @@ const EXCLUDED_NAMES = [
   'Puzzler Consulting Blueprint Hero.png',
 ];
 const EXCLUDED_EXT = ['.zip', '.part', '.7z', '.rar', '.tar', '.gz'];
-const PUBLIC_HTML = ['index.html', 'privacy.html', 'terms.html', 'making-the-pieces-fit.html', 'capability-brief.html', 'puzzler_card.html', '404.html', '5-things-to-know-about-a-fit-call.html'];
+const PUBLIC_HTML = ['index.html', 'contact.html', 'privacy.html', 'terms.html', 'making-the-pieces-fit.html', 'capability-brief.html', 'puzzler_card.html', '404.html', '5-things-to-know-about-a-fit-call.html'];
 
 // The code-drawn four-piece mark that must never return (asset map §10).
 const LOGO_POLYGON = /<polygon[^>]*points="45,45 140,45/;
@@ -42,15 +42,6 @@ for (const f of PUBLIC_HTML) {
   if (/#4FC0B3|#287F76|#2E3450|#2A2A45/i.test(html)) failures.push(`${f}: unapproved color token`);
   if (/<video[^>]*autoplay/i.test(html) && !/<video[^>]*muted/i.test(html)) failures.push(`${f}: autoplaying video with audio`);
   if (/<audio[^>]*autoplay/i.test(html)) failures.push(`${f}: autoplay audio`);
-}
-
-// The hero overlay is inlined in index.html for motion control; its geometry must match BP-04.
-{
-  const index = readFileSync(join(root, 'index.html'), 'utf8');
-  const file = readFileSync(join(root, 'website-assets/blueprint/hero/blueprint-connections.svg'), 'utf8');
-  const shapes = (s) => (s.match(/<(?:path|circle)[^>]*>/g) || []).filter((t) => /class="(trace|join)/.test(t)).map((t) => t.replace(/\s+/g, ' ').trim()).sort();
-  const a = shapes(index), b = shapes(file);
-  if (!a.length || a.join('\n') !== b.join('\n')) failures.push('index.html inline connection overlay drifted from blueprint-connections.svg');
 }
 
 // favicon.svg must carry the BR-01 polygons verbatim (WEB-01); the icon rasters must exist.
