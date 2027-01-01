@@ -11,6 +11,18 @@
     {
       "source": "/5-things-to-know-about-a-fit-call",
       "destination": "/5-things-to-know-about-a-fit-call.html"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy.html"
+    },
+    {
+      "source": "/terms",
+      "destination": "/terms.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact.html"
     }
   ],
   "redirects": [
@@ -37,6 +49,21 @@
     {
       "source": "/5things",
       "destination": "/5-things-to-know-about-a-fit-call",
+      "permanent": true
+    },
+    {
+      "source": "/about",
+      "destination": "/contact#about",
+      "permanent": false
+    },
+    {
+      "source": "/about.html",
+      "destination": "/contact#about",
+      "permanent": false
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/contact",
       "permanent": true
     }
   ],

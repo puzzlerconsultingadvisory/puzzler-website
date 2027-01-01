@@ -1,0 +1,6 @@
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const mb=$('.menu');mb.onclick=()=>mb.setAttribute('aria-expanded',mb.getAttribute('aria-expanded')!=='true');
+$$('#nav a').forEach(a=>a.addEventListener('click',()=>mb.setAttribute('aria-expanded','false')));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&mb.getAttribute('aria-expanded')==='true'){mb.setAttribute('aria-expanded','false');mb.focus()}});
+const hs=()=>{const d=location.hash&&document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS')d.open=true};addEventListener('hashchange',hs);hs();
+const dlg=$('#dlg');if(dlg){const v=$('#dv');document.addEventListener('click',e=>{const b=e.target.closest('.post');if(!b)return;v.poster=`/website-assets/front-desk/media/${b.dataset.k}.webp`;v.src=`/website-assets/front-desk/media/${b.dataset.k}.mp4`;$('#dt').textContent=b.dataset.t;const l=$('#dl');l.hidden=!b.dataset.l;l.href=b.dataset.l||'#';l.textContent=b.dataset.l.includes('youtube')?'Watch it all on YouTube':'Watch it all on TikTok';dlg.showModal();v.play().catch(()=>{})});$('#dx').onclick=()=>dlg.close();dlg.addEventListener('close',()=>{v.pause();v.removeAttribute('src');v.load()});dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()})}

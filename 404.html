@@ -56,21 +56,23 @@
   .btn:focus-visible { outline: 3px solid var(--white); outline-offset: 2px; }
   footer { text-align: center; font-size: 12px; color: rgba(255,255,255,.6); padding: 20px 24px 28px; line-height: 1.7; }
   footer a { color: rgba(255,255,255,.8); text-decoration: none; }
+  .scatter { display: block; width: 100%; max-width: 560px; height: auto; margin: 0 auto 22px; }
 </style>
+<script defer src="/website-assets/front-desk/count.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 <div class="bar" aria-hidden="true"></div>
 <main>
   <div class="box">
     <p class="kicker">404 · Page not found</p>
-    <h1>That piece isn’t here.</h1>
-    <p>The page you asked for doesn’t exist or has moved. Everything Puzzler does is on the homepage, and the two short films are one click away.</p>
+    <svg class="scatter" viewBox="0 0 700 280" aria-hidden="true" focusable="false"><path fill="#E94F4A" transform="translate(92 120) rotate(-24) scale(0.82)" d="M-50 -50L-10 -50C-6 -52 -8 -56 -11 -60C-16 -70 -8 -75 0 -75C8 -75 16 -70 11 -60C8 -56 6 -52 10 -50L50 -50L50 -10C48 -6 44 -8 40 -11C30 -16 25 -8 25 0C25 8 30 16 40 11C44 8 48 6 50 10L50 50L-50 50L-50 10C-52 6 -56 8 -60 11C-70 16 -75 8 -75 0C-75 -8 -70 -16 -60 -11C-56 -8 -52 -6 -50 -10L-50 -50Z"/><path fill="#F5CF48" transform="translate(236 78) rotate(17) scale(0.7)" d="M-50 -50L-10 -50C-6 -48 -8 -44 -11 -40C-16 -30 -8 -25 0 -25C8 -25 16 -30 11 -40C8 -44 6 -48 10 -50L50 -50L50 -10C52 -6 56 -8 60 -11C70 -16 75 -8 75 0C75 8 70 16 60 11C56 8 52 6 50 10L50 50L10 50C6 52 8 56 11 60C16 70 8 75 0 75C-8 75 -16 70 -11 60C-8 56 -6 52 -10 50L-50 50L-50 -50Z"/><path fill="#30A396" transform="translate(356 150) rotate(-9) scale(0.9)" d="M-50 -50L-10 -50C-6 -52 -8 -56 -11 -60C-16 -70 -8 -75 0 -75C8 -75 16 -70 11 -60C8 -56 6 -52 10 -50L50 -50L50 50L10 50C6 48 8 44 11 40C16 30 8 25 0 25C-8 25 -16 30 -11 40C-8 44 -6 48 -10 50L-50 50L-50 10C-52 6 -56 8 -60 11C-70 16 -75 8 -75 0C-75 -8 -70 -16 -60 -11C-56 -8 -52 -6 -50 -10L-50 -50Z"/><path fill="#F39C4A" transform="translate(500 92) rotate(33) scale(0.74)" d="M-50 -50L50 -50L50 -10C52 -6 56 -8 60 -11C70 -16 75 -8 75 0C75 8 70 16 60 11C56 8 52 6 50 10L50 50L10 50C6 48 8 44 11 40C16 30 8 25 0 25C-8 25 -16 30 -11 40C-8 44 -6 48 -10 50L-50 50L-50 10C-48 6 -44 8 -40 11C-30 16 -25 8 -25 0C-25 -8 -30 -16 -40 -11C-44 -8 -48 -6 -50 -10L-50 -50Z"/><path fill="#7ABF5F" transform="translate(612 166) rotate(-18) scale(0.8)" d="M-50 -50L-10 -50C-6 -52 -8 -56 -11 -60C-16 -70 -8 -75 0 -75C8 -75 16 -70 11 -60C8 -56 6 -52 10 -50L50 -50L50 -10C48 -6 44 -8 40 -11C30 -16 25 -8 25 0C25 8 30 16 40 11C44 8 48 6 50 10L50 50L10 50C6 52 8 56 11 60C16 70 8 75 0 75C-8 75 -16 70 -11 60C-8 56 -6 52 -10 50L-50 50L-50 -50Z"/><path fill="#FFFFFF" transform="translate(222 212) rotate(48) scale(0.62)" d="M-50 -50L-10 -50C-6 -48 -8 -44 -11 -40C-16 -30 -8 -25 0 -25C8 -25 16 -30 11 -40C8 -44 6 -48 10 -50L50 -50L50 50L10 50C6 52 8 56 11 60C16 70 8 75 0 75C-8 75 -16 70 -11 60C-8 56 -6 52 -10 50L-50 50L-50 10C-52 6 -56 8 -60 11C-70 16 -75 8 -75 0C-75 -8 -70 -16 -60 -11C-56 -8 -52 -6 -50 -10L-50 -50Z"/><path fill="#F4F4F8" transform="translate(478 222) rotate(-40) scale(0.58)" d="M-50 -50L-10 -50C-6 -52 -8 -56 -11 -60C-16 -70 -8 -75 0 -75C8 -75 16 -70 11 -60C8 -56 6 -52 10 -50L50 -50L50 -10C52 -6 56 -8 60 -11C70 -16 75 -8 75 0C75 8 70 16 60 11C56 8 52 6 50 10L50 50L-50 50L-50 10C-48 6 -44 8 -40 11C-30 16 -25 8 -25 0C-25 -8 -30 -16 -40 -11C-44 -8 -48 -6 -50 -10L-50 -50Z"/></svg>
+    <h1>Looks like the pieces aren’t coming together.</h1>
+    <p>This page is missing. We checked under the couch. Let’s start again from the homepage.</p>
     <nav class="links" aria-label="Where to go next">
       <a href="/">Homepage</a>
-      <a href="/capability-brief">Capability Brief</a>
-      <a href="/making-the-pieces-fit">Making the Pieces Fit</a>
     </nav>
-    <a class="btn" href="https://calendly.com/mark-puzzlerconsultingandadvisory/30min">Book a Fit Call</a>
+    <a class="btn" href="https://calendar.app.google/wcFv7rvnjHYcRwmc6">Book a Fit Call</a>
   </div>
 </main>
 <footer>
